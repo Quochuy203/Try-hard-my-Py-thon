@@ -1,7 +1,9 @@
 .venv/
-__pycache__/
-*.ipynb_checkpoints/
-max_kernel_c
-max_kernel_cpp
-.venv/
 venv/
+path/
+
+__pycache__/
+.ipynb_checkpoints/
+
+*.pyc
+*.txt
